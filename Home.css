@@ -1,0 +1,220 @@
+/* Hero Section */
+#hero {
+    background-color: #f5f7fb;
+    padding: 80px 5% 100px;
+}
+
+.hero-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.hero-text {
+    flex: 1;
+    padding-right: 40px;
+}
+
+.hero-text h1 {
+    font-size: 2.8rem;
+    color: #122853;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero-text p {
+    color: #535353;
+    margin-bottom: 30px;
+    font-size: 1.1rem;
+    max-width: 600px;
+}
+
+.hero-text-btns {
+    display: flex;
+    gap: 15px;
+}
+
+.hero-text-btns a {
+    display: flex;
+    align-items: center;
+    padding: 12px 25px;
+    background-color: #122853;
+    color: white;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    transition: background-color 0.3s;
+}
+
+.hero-text-btns a:hover {
+    background-color: #014dd5;
+}
+
+.hero-text-btns a i {
+    margin-right: 8px;
+    font-size: 0.8rem;
+}
+
+.hero-img {
+    flex: 1;
+}
+
+.hero-img img {
+    width: 100%;
+    max-height: 500px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+/* Appointment Search */
+.appointment-search-container {
+    max-width: 910px;
+    background-color: white;
+    padding: 20px;
+    margin: -60px auto 0;
+    border-radius: 10px;
+    box-shadow: 2px 16px 30px rgba(0,0,0,0.12);
+    position: relative;
+    z-index: 3;
+}
+
+.appointment-search-container h3 {
+    color: #122853;
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+.appointment-search {
+    display: grid;
+    grid-template-columns: 1fr 1fr 60px;
+    gap: 15px;
+}
+
+.appo-search-box {
+    display: flex;
+    align-items: center;
+    padding: 10px 15px;
+    border-radius: 5px;
+    background-color: #f5f7fb;
+    border: 1px solid #e4e4e4;
+}
+
+.appo-search-box i {
+    color: #535353;
+    margin-right: 10px;
+    font-size: 0.9rem;
+}
+
+.appo-search-box input {
+    width: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    font-size: 0.9rem;
+}
+
+.appointment-search button {
+    background-color: #014dd5;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.appointment-search button:hover {
+    background-color: #003a9e;
+}
+
+/* What We Provide */
+.what-we-provide {
+    max-width: 1200px;
+    margin: 80px auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding: 0 5%;
+}
+
+.w-info-box {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s;
+}
+
+.w-info-box:hover {
+    transform: translateY(-5px);
+}
+
+.w-info-icon {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 15px;
+    border-radius: 5px;
+    font-size: 1.5rem;
+    color: #122853;
+}
+
+.w-info-box1 .w-info-icon {
+    background-color: #ffdad4;
+}
+
+.w-info-box2 .w-info-icon {
+    background-color: #d4ffe1;
+}
+
+.w-info-box3 .w-info-icon {
+    background-color: #d4e7ff;
+}
+
+.w-info-text strong {
+    color: #122853;
+    font-size: 1.1rem;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.w-info-text p {
+    color: #535353;
+    font-size: 0.9rem;
+}
+
+/* Responsive */
+@media (max-width: 1050px) {
+    .hero-content {
+        flex-direction: column-reverse;
+        gap: 40px;
+    }
+    
+    .hero-text {
+        padding-right: 0;
+        text-align: center;
+    }
+    
+    .hero-text-btns {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-text h1 {
+        font-size: 2.2rem;
+    }
+    
+    .appointment-search {
+        grid-template-columns: 1fr;
+    }
+    
+    .what-we-provide {
+        grid-template-columns: 1fr;
+    }
+}

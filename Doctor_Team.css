@@ -1,0 +1,183 @@
+/* Team Section */
+#team {
+    padding: 80px 5%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.team-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.team-heading h3 {
+    font-size: 2.4rem;
+    color: #122853;
+    margin-bottom: 15px;
+}
+
+.team-heading p {
+    color: #535353;
+    font-size: 1.1rem;
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.team-heading p b {
+    color: #014dd5;
+}
+
+.team-box-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.team-box {
+    background-color: #f5f7fb;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.team-box:hover {
+    transform: translateY(-5px);
+}
+
+.team-img {
+    height: 300px;
+    background-color: #e4e9f7;
+    display: flex;
+    align-items: flex-end;
+}
+
+.team-img img {
+    width: 100%;
+    height: 95%;
+    object-fit: contain;
+    object-position: center bottom;
+}
+
+.team-text {
+    padding: 20px;
+    text-align: center;
+}
+
+.team-text strong {
+    display: block;
+    color: #122853;
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+}
+
+.team-text span {
+    color: #535353;
+    font-size: 0.9rem;
+}
+
+/* Testimonials */
+#testimonials {
+    padding: 80px 5%;
+    background-color: #f5f7fb;
+    margin-top: 80px;
+}
+
+.testimonials-heading {
+    max-width: 800px;
+    margin: 0 auto 50px;
+    text-align: center;
+}
+
+.testimonials-heading h2 {
+    font-size: 2.2rem;
+    color: #122853;
+    margin-bottom: 15px;
+}
+
+.testimonials-heading p {
+    color: #535353;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.testimonials-content {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.testimonials-img img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.t-profile {
+    display: flex;
+    margin-bottom: 30px;
+    align-items: center;
+}
+
+.t-profile-img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin-right: 20px;
+    flex-shrink: 0;
+}
+
+.t-profile-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.t-profile-text strong {
+    display: block;
+    color: #122853;
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+}
+
+.t-profile-text span {
+    color: #535353;
+    font-size: 0.9rem;
+}
+
+.t-rating {
+    color: #ffbc02;
+    margin-top: 5px;
+    font-size: 0.9rem;
+}
+
+/* Responsive */
+@media (max-width: 980px) {
+    .team-box-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .testimonials-content {
+        grid-template-columns: 1fr;
+    }
+    
+    .testimonials-img {
+        order: -1;
+        max-width: 500px;
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .team-box-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .team-heading h3 {
+        font-size: 2rem;
+    }
+}
